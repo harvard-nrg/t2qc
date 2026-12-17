@@ -4,7 +4,7 @@
   "description": "Run T2QC on a MR Session",
   "version": "1.0.0",
   "schema-version": "1.0",
-  "image": "neuroinformatics/t2qc",
+  "image": "ghcr.io/harvard-nrg/t2qc:latest",
   "type": "docker",
   "working-directory": "/sw/apps/t2qc/",
   "command-line": "-v tandem #SESSION_LABEL# #RUN# --bids-dir /bids #SUBTASKS# --artifacts-dir /artifacts",
